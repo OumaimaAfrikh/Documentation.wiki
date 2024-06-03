@@ -1,1 +1,1 @@
-Welcome to WeCollab Documentatio!
+Welcome to WeCollab Documentation!
