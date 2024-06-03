@@ -6,6 +6,6 @@
                         -Oumaima Afrikh  
                         -Meriem Pioui
 
-**Frontend Design Element **
+**Frontend Design Element** 
 
-Architecture : 
+**Architecture**  
